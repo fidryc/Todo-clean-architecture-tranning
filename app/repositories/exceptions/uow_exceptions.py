@@ -1,0 +1,2 @@
+class UnitOfWorkSQLAlchemyExc(Exception):
+    pass
